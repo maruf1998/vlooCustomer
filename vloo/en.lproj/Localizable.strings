@@ -1,0 +1,250 @@
+/* 
+  Localizable.strings
+  Tarjim
+
+  Created by Maroofff   on 12/03/24.
+  
+*/
+"Get Started" = "Get Started";
+"Sign In" = "Sign In";
+"Enter your phone number" = "Enter your phone number";
+"Phone Number" = "Phone Number";
+"Verification Code" = "Verification Code";
+"Enter the verification code send at" = "Enter the verification code send at";
+"Resend Code" = "Resend Code";
+"Verify" = "Verify";
+
+"Contact Us" = "Contact Us";
+"Inbox" = "Inbox";
+"Email Us" = "Email Us";
+"Email" = "Email";
+"Submit" = "Submit";
+"Name" = "Name";
+
+"Help" = "Help";
+
+"Privacy and Conditions" = "Privacy and Conditions";
+"Terms of Services" = "Terms of Services";
+"Updated" = "Updated";
+"About Us" = "About Us";
+"About Vloo" = "About Vloo";
+
+"Change Language" = "Change Language";
+"Save" = "Save";
+
+"Order History" = "Order History";
+"Pending" = "Pending";
+"Completed" = "Completed";
+"Rate Service" = "Rate Service";
+"Appointment Details" = "Appointment Details";
+"Servie Details" = "Servie Details";
+
+"Location Name" = "Location Name";
+"Status" = "Status";
+"Featured Services" = "Featured Services";
+
+"Select a Vehicle" = "Select a Vehicle";
+"Add a new car" = "Add a new car";
+"Car Brand" = "Car Brand";
+"Brand" = "Brand";
+"Car Model" = "Car Model";
+"Model" = "Model";
+"Year" = "Year";
+"Number Plate" = "Number Plate";
+"Car Color" = "Car Color";
+"(Tap on wheel to select color)" = "(Tap on wheel to select color)";
+"Select Service" = "Select Service";
+"Extras" = "Extras";
+"Next" = "Next";
+
+"Notifications" = "Notifications";
+
+"Details" = "Details";
+"Reviews" = "Reviews";
+"Working Hours" = "Working Hours";
+"Opens" = "Opens";
+"Closes" = "Closes";
+
+"Saved Cars" = "Saved Cars";
+"Add Another Car" = "Add Another Car";
+
+"Select Address" = "Select Address";
+
+"Add Another Address" = "Add Another Address";
+
+"Select Date and Time" = "Select Date and Time";
+"Choose Time" = "Choose Time";
+
+"Payment" = "Payment";
+
+"Car Details :" = "Car Details :";
+
+"Select Address" = "Select Address";
+"Search Address..." = "Search Address...";
+"Select Address Type" = "Select Address Type";
+"House No., Building Name (Required)*" = "House No., Building Name (Required)*";
+"Address" = "Address";
+
+"Details" = "Details";
+"● Service Details" = "● Service Details";
+"● Appointment Details" = "● Appointment Details";
+"● Service Location" = "● Service Location";
+"Complete Service" = "Complete Service";
+
+"Type here to send..." = "Type here to send...";
+
+"Congratulations" = "Congratulations";
+"Your appointment has been successfully booked." = "Your appointment has been successfully booked.";
+"Check order status" = "Check order status";
+
+"Done" = "Done";
+
+"Service Completed" = "Service Completed";
+"Your service has been marked as completed" = "Your service has been marked as completed";
+"Before" = "Before";
+"After" = "After";
+"Complete & Review" = "Complete & Review";
+"Close" = "Close";
+
+"Give a Review" = "Give a Review";
+"Select Photos" = "Select Photos";
+"Submit" = "Submit";
+"SKIP" = "SKIP";
+
+"Thank You" = "Thank You";
+"Thank you for your valuable feedback." = "Thank you for your valuable feedback.";
+"Go to Home" = "Go to Home";
+
+"Personal Information" = "Personal Information";
+"Enter Your Name" = "Enter Your Name";
+"Enter Your Email" = "Enter Your Email";
+"Phone Number" = "Phone Number";
+"Save Changes" = "Save Changes";
+
+"Please Enter a valid mobile number." = "Please Enter a valid mobile number.";
+"Enter OTP" = "Enter OTP";
+"OTP sent successfully." = "OTP sent successfully.";
+"Phone number verified successfully." = "Phone number verified successfully.";
+"OTP verification failed." = "OTP verification failed.";
+
+"OK" = "OK";
+
+"Describe the problem you are having..." = "Describe the problem you are having...";
+"Please enter email." = "Please enter email.";
+"Please enter valid email." = "Please enter valid email.";
+"Please enter name." = "Please enter name.";
+"Please enter description." = "Please enter description.";
+
+"Request ID :" = "Request ID :";
+
+"Wallet" = "Wallet";
+"Add a Car" = "Add a Car";
+"My Orders" = "My Orders";
+"About Us" = "About Us";
+"Contact Us" = "Contact Us";
+"Help" = "Help";
+"Privacy and Conditions" = "Privacy and Conditions";
+"Sign Out" = "Sign Out";
+
+"Order ID :" = "Order ID :";
+"Car Model :" = "Car Model :";
+"Address :" = "Address :";
+"Date & Time :" = "Date & Time :";
+"More Details" = "More Details";
+
+"Select car brand first!" = "Select car brand first!";
+"Please select car brand." = "Please select car brand.";
+"Please select car model." = "Please select car model.";
+"Please select year." = "Please select year.";
+"Please enter number plate." = "Please enter number plate.";
+"Please enter number plate." = "Please enter number plate.";
+"Please select a color." = "Please select a color.";
+"Please select a service." = "Please select a service.";
+"Please select a service." = "Please select a service.";
+
+"Today" = "Today";
+"Yesterday" = "Yesterday";
+
+"Add a Car" = "Add a Car";
+"Add Address" = "Add Address";
+"My Orders" = "My Orders";
+"Change Language" = "Change Language";
+"About Us" = "About Us";
+"Contact Us" = "Contact Us";
+"Help" = "Help";
+"Privacy and Conditions" = "Privacy and Conditions";
+"Sign Out" = "Sign Out";
+"Are you sure you want to sign out?" = "Are you sure you want to sign out?";
+"Cancel" = "Cancel";
+
+"Select Ca" = "Select Car";
+"Saved Cars" = "Saved Cars";
+"Please select the car that you want to get washed." = "Please select the car that you want to get washed.";
+"Delete" = "Delete";
+"Are you sure you want to delete this car?" = "Are you sure you want to delete this car?";
+
+"Please select car brand." = "Please select car brand.";
+"Please select car model." = "Please select car model.";
+"Please enter year." = "Please enter year.";
+"Please enter number plate text." = "Please enter number plate text.";
+"Please select a color." = "Please select a color.";
+"Select car brand first!" = "Select car brand first!";
+
+"Saved Address" = "Saved Address";
+"Select Address" = "Select Address";
+"Please select the address where you want to get your car washed." = "Please select the address where you want to get your car washed.";
+"Delete" = "Delete";
+"Are you sure you want to delete this address?" = "Are you sure you want to delete this address?";
+
+"Update" = "Update";
+"Save" = "Save";
+"Please enter name of address." = "Please enter name of address.";
+"Please enter house No, Building Name." = "Please enter house No, Building Name.";
+"Please select Address." = "Please select Address.";
+
+"Please select the time slot when you want to get your car washed." = "Please select the time slot when you want to get your car washed.";
+
+"Payment cancel." = "Payment cancel.";
+
+"Write here..." = "Write here...";
+"Choose Image" = "Choose Image";
+"Camera" = "Camera";
+"Gallery" = "Gallery";
+"Please enter description." = "Please enter description.";
+"Warning" = "Warning";
+"You don't have camera" = "You don't have camera";
+
+"Please select rating." = "Please select rating.";
+"Please enter review." = "Please enter review.";
+"You can select Maximum 4 Images." = "You can select Maximum 4 Images.";
+"Restricted" = "Restricted";
+"You've been restricted from using the camera on this device. Without camera access you can't select images." = "You've been restricted from using the camera on this device. Without camera access you can't select images.";
+"It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Close this app.\n\n2. Open the Settings app.\n\n3. Scroll to the bottom and select this app in the list.\n\n4. Allow Access.\n\n5. Open this app and try again." = "It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Close this app.\n\n2. Open the Settings app.\n\n3. Scroll to the bottom and select this app in the list.\n\n4. Allow Access.\n\n5. Open this app and try again.";
+"It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Touch the Go button below to open the Settings app.\n\n2. Allow Access.\n\n3. Open this app and try again." = "It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Touch the Go button below to open the Settings app.\n\n2. Allow Access.\n\n3. Open this app and try again.";
+"Go" = "Go";
+"Error" = "Error";
+
+"• Order ID :" = "• Order ID :";
+"• Car Model :" = "• Car Model :";
+"• Car Number Plate :" = "• Car Number Plate :";
+"• Date & Time :" = "• Date & Time :";
+
+"Please enter message." = "Please enter message.";
+
+"Please enter name." = "Please enter name.";
+"Please enter email." = "Please enter email.";
+"Please enter valid email." = "Please enter valid email.";
+
+"Service Accepted" = "Service Accepted";
+"Service In-Progress" = "Service In-Progress";
+"Completed" = "Completed";
+
+"Currently, you don’t have any active washes.Schedule one now." = "Currently, you don’t have any active washes.\nSchedule one now.";
+"No notifications yet." = "No notifications yet.";
+"No records found." = "No records found.";
+"You don’t have any pending orders." = "You don’t have any pending orders.";
+"You haven’t completed any orders yet." = "You haven’t completed any orders yet.";
+"There are no reviews for this service yet." = "There are no reviews for this service yet.";
+"You don’t have any saved cars yet." = "You don’t have any saved cars yet.";
+"You don’t have any saved addresses yet." = "You don’t have any saved addresses yet.";
+"Time slots are not available on this date. Please choose another date." = "Time slots are not available on this date. Please choose another date.";

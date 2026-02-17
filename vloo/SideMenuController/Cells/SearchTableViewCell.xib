@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="MontserratAlt1-Bold.otf">
+            <string>MontserratAlt1-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="SearchTableViewCell" rowHeight="60" id="KGk-i7-Jjw" customClass="SearchTableViewCell" customModule="FirstFaceApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="386" height="62"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="386" height="62"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view hidden="YES" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="vog-4u-v6g">
+                        <rect key="frame" x="41" y="10" width="291" height="42"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="FACEAPP" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XDH-Th-RRz">
+                        <rect key="frame" x="47" y="10" width="325" height="35"/>
+                        <fontDescription key="fontDescription" name="MontserratAlt1-Bold" family="Montserrat-Alt1" pointSize="17"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="calendarBlue" translatesAutoresizingMaskIntoConstraints="NO" id="9Q4-Qc-XZ2">
+                        <rect key="frame" x="8" y="15" width="25" height="25"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="25" id="7QL-bu-vRN"/>
+                            <constraint firstAttribute="height" constant="25" id="L1L-lU-fJQ"/>
+                        </constraints>
+                    </imageView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="XDH-Th-RRz" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="1hb-1I-nmX"/>
+                    <constraint firstItem="XDH-Th-RRz" firstAttribute="centerY" secondItem="9Q4-Qc-XZ2" secondAttribute="centerY" id="Pc0-cv-7KD"/>
+                    <constraint firstItem="9Q4-Qc-XZ2" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="8" id="Rgc-0E-cuw"/>
+                    <constraint firstAttribute="bottom" secondItem="9Q4-Qc-XZ2" secondAttribute="bottom" constant="21.5" id="YGj-yh-wqv"/>
+                    <constraint firstAttribute="trailing" secondItem="XDH-Th-RRz" secondAttribute="trailing" constant="14" id="g40-Tk-aKt"/>
+                    <constraint firstItem="XDH-Th-RRz" firstAttribute="leading" secondItem="9Q4-Qc-XZ2" secondAttribute="trailing" constant="14" id="i1q-K3-fn7"/>
+                    <constraint firstItem="9Q4-Qc-XZ2" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="15" id="jgu-Pg-PXT"/>
+                    <constraint firstAttribute="bottom" secondItem="XDH-Th-RRz" secondAttribute="bottom" constant="16.5" id="mnO-uo-7Hw"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="imgIcon" destination="9Q4-Qc-XZ2" id="aGN-nv-9BI"/>
+                <outlet property="lblTitle" destination="XDH-Th-RRz" id="csu-I7-5jj"/>
+                <outlet property="vwBG" destination="vog-4u-v6g" id="Bpl-q4-urv"/>
+            </connections>
+            <point key="canvasLocation" x="40" y="118.74062968515743"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="calendarBlue" width="14" height="14"/>
+    </resources>
+</document>

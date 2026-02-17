@@ -1,0 +1,250 @@
+/* 
+  Localizable.strings
+  Tarjim
+
+  Created by Maroofff   on 12/03/24.
+  
+*/
+"Get Started" = "শুরু করুন";
+"Sign In" = "সাইন ইন করুন";
+"Enter your phone number" = "আপনার ফোন নম্বর লিখুন";
+"Phone Number" = "ফোন নম্বর";
+"Verification Code" = "ভেরিফিকেশন কোড";
+"Enter the verification code send at" = "যে নম্বরে কোড পাঠানো হয়েছে সেখানে কোডটি লিখুন";
+"Resend Code" = "কোড পুনরায় পাঠান";
+"Verify" = "যাচাই করুন";
+
+"Contact Us" = "যোগাযোগ করুন";
+"Inbox" = "ইনবক্স";
+"Email Us" = "আমাদের ইমেল করুন";
+"Email" = "ইমেল";
+"Submit" = "জমা দিন";
+"Name" = "নাম";
+
+"Help" = "সাহায্য";
+
+"Privacy and Conditions" = "গোপনীয়তা ও শর্তাবলী";
+"Terms of Services" = "সেবার শর্তাবলী";
+"Updated" = "আপডেট হয়েছে";
+"About Us" = "আমাদের সম্পর্কে";
+"About Vloo" = "Vloo সম্পর্কে";
+
+"Change Language" = "ভাষা পরিবর্তন করুন";
+"Save" = "সংরক্ষণ করুন";
+
+"Order History" = "অর্ডার ইতিহাস";
+"Pending" = "মুলতুবি";
+"Completed" = "সম্পন্ন";
+"Rate Service" = "সেবা মূল্যায়ন করুন";
+"Appointment Details" = "অ্যাপয়েন্টমেন্টের বিবরণ";
+"Servie Details" = "সেবার বিবরণ";
+
+"Location Name" = "অবস্থান নাম";
+"Status" = "অবস্থা";
+"Featured Services" = "বৈশিষ্ট্যযুক্ত সেবা";
+
+"Select a Vehicle" = "একটি যানবাহন নির্বাচন করুন";
+"Add a new car" = "একটি নতুন গাড়ি যোগ করুন";
+"Car Brand" = "গাড়ির ব্র্যান্ড";
+"Brand" = "ব্র্যান্ড";
+"Car Model" = "গাড়ির মডেল";
+"Model" = "মডেল";
+"Year" = "বছর";
+"Number Plate" = "নম্বর প্লেট";
+"Car Color" = "গাড়ির রঙ";
+"(Tap on wheel to select color)" = "(রঙ নির্বাচন করতে চাকা ট্যাপ করুন)";
+"Select Service" = "সেবা নির্বাচন করুন";
+"Extras" = "অতিরিক্ত";
+"Next" = "পরবর্তী";
+
+"Notifications" = "বিজ্ঞপ্তি";
+
+"Details" = "বিস্তারিত";
+"Reviews" = "রিভিউ";
+"Working Hours" = "কর্মঘণ্টা";
+"Opens" = "খোলে";
+"Closes" = "বন্ধ হয়";
+
+"Saved Cars" = "সংরক্ষিত গাড়ি";
+"Add Another Car" = "আরেকটি গাড়ি যোগ করুন";
+
+"Select Address" = "ঠিকানা নির্বাচন করুন";
+
+"Add Another Address" = "আরেকটি ঠিকানা যোগ করুন";
+
+"Select Date and Time" = "তারিখ এবং সময় নির্বাচন করুন";
+"Choose Time" = "সময় নির্বাচন করুন";
+
+"Payment" = "পেমেন্ট";
+
+"Car Details :" = "গাড়ির বিবরণ :";
+
+"Select Address" = "ঠিকানা নির্বাচন করুন";
+"Search Address..." = "ঠিকানা অনুসন্ধান করুন...";
+"Select Address Type" = "ঠিকানার ধরন নির্বাচন করুন";
+"House No., Building Name (Required)*" = "বাড়ির নম্বর, বিল্ডিংয়ের নাম (প্রয়োজনীয়)*";
+"Address" = "ঠিকানা";
+
+"Details" = "বিস্তারিত";
+"● Service Details" = "● সেবার বিবরণ";
+"● Appointment Details" = "● অ্যাপয়েন্টমেন্টের বিবরণ";
+"● Service Location" = "● সেবা অবস্থান";
+"Complete Service" = "সেবা সম্পন্ন করুন";
+
+"Type here to send..." = "এখানে টাইপ করুন...";
+
+"Congratulations" = "অভিনন্দন";
+"Your appointment has been successfully booked." = "আপনার অ্যাপয়েন্টমেন্ট সফলভাবে বুক করা হয়েছে।";
+"Check order status" = "অর্ডারের অবস্থা দেখুন";
+
+"Done" = "সম্পন্ন";
+
+"Service Completed" = "সেবা সম্পন্ন হয়েছে";
+"Your service has been marked as completed" = "আপনার সেবাটি সম্পন্ন হিসাবে চিহ্নিত করা হয়েছে";
+"Before" = "আগে";
+"After" = "পরবর্তী";
+"Complete & Review" = "সম্পন্ন ও রিভিউ করুন";
+"Close" = "বন্ধ করুন";
+
+"Give a Review" = "রিভিউ দিন";
+"Select Photos" = "ছবি নির্বাচন করুন";
+"Submit" = "জমা দিন";
+"SKIP" = "এড়িয়ে যান";
+
+"Thank You" = "ধন্যবাদ";
+"Thank you for your valuable feedback." = "আপনার মূল্যবান প্রতিক্রিয়ার জন্য ধন্যবাদ।";
+"Go to Home" = "হোমে যান";
+
+"Personal Information" = "ব্যক্তিগত তথ্য";
+"Enter Your Name" = "আপনার নাম লিখুন";
+"Enter Your Email" = "আপনার ইমেল লিখুন";
+"Phone Number" = "ফোন নম্বর";
+"Save Changes" = "পরিবর্তন সংরক্ষণ করুন";
+
+"Please Enter a valid mobile number." = "দয়া করে একটি বৈধ মোবাইল নম্বর লিখুন।";
+"Enter OTP" = "ওটিপি লিখুন";
+"OTP sent successfully." = "ওটিপি সফলভাবে পাঠানো হয়েছে।";
+"Phone number verified successfully." = "ফোন নম্বর সফলভাবে যাচাই করা হয়েছে।";
+"OTP verification failed." = "ওটিপি যাচাই ব্যর্থ হয়েছে।";
+
+"OK" = "ঠিক আছে";
+
+"Describe the problem you are having..." = "আপনি যে সমস্যার সম্মুখীন হচ্ছেন তা বর্ণনা করুন...";
+"Please enter email." = "দয়া করে ইমেইল লিখুন।";
+"Please enter valid email." = "দয়া করে বৈধ ইমেইল লিখুন।";
+"Please enter name." = "দয়া করে নাম লিখুন।";
+"Please enter description." = "দয়া করে বিবরণ লিখুন।";
+
+"Request ID :" = "অনুরোধ আইডি :";
+
+"Wallet" = "ওয়ালেট";
+"Add a Car" = "একটি গাড়ি যোগ করুন";
+"My Orders" = "আমার অর্ডারসমূহ";
+"About Us" = "আমাদের সম্পর্কে";
+"Contact Us" = "যোগাযোগ করুন";
+"Help" = "সাহায্য";
+"Privacy and Conditions" = "গোপনীয়তা এবং শর্তাবলী";
+"Sign Out" = "সাইন আউট";
+
+"Order ID :" = "অর্ডার আইডি :";
+"Car Model :" = "গাড়ির মডেল :";
+"Address :" = "ঠিকানা :";
+"Date & Time :" = "তারিখ এবং সময় :";
+"More Details" = "আরও বিস্তারিত";
+
+"Select car brand first!" = "প্রথমে গাড়ির ব্র্যান্ড নির্বাচন করুন!";
+"Please select car brand." = "দয়া করে গাড়ির ব্র্যান্ড নির্বাচন করুন।";
+"Please select car model." = "দয়া করে গাড়ির মডেল নির্বাচন করুন।";
+"Please select year." = "দয়া করে বছর নির্বাচন করুন।";
+"Please enter number plate." = "দয়া করে নাম্বার প্লেট লিখুন।";
+"Please enter number plate." = "দয়া করে নাম্বার প্লেট লিখুন।";
+"Please select a color." = "দয়া করে একটি রঙ নির্বাচন করুন।";
+"Please select a service." = "দয়া করে একটি পরিষেবা নির্বাচন করুন।";
+"Please select a service." = "দয়া করে একটি পরিষেবা নির্বাচন করুন।";
+
+"Today" = "আজ";
+"Yesterday" = "গতকাল";
+
+"Add a Car" = "একটি গাড়ি যোগ করুন";
+"Add Address" = "একটি ঠিকানা যোগ করুন";
+"My Orders" = "আমার অর্ডারসমূহ";
+"Change Language" = "ভাষা পরিবর্তন করুন";
+"About Us" = "আমাদের সম্পর্কে";
+"Contact Us" = "যোগাযোগ করুন";
+"Help" = "সাহায্য";
+"Privacy and Conditions" = "গোপনীয়তা এবং শর্তাবলী";
+"Sign Out" = "সাইন আউট";
+"Are you sure you want to sign out?" = "আপনি কি নিশ্চিত আপনি সাইন আউট করতে চান?";
+"Cancel" = "বাতিল";
+
+"Select Ca" = "গাড়ি নির্বাচন করুন";
+"Saved Cars" = "সংরক্ষিত গাড়ি";
+"Please select the car that you want to get washed." = "দয়া করে যে গাড়িটি ধুতে চান তা নির্বাচন করুন।";
+"Delete" = "মুছে ফেলুন";
+"Are you sure you want to delete this car?" = "আপনি কি নিশ্চিত আপনি এই গাড়িটি মুছে ফেলতে চান?";
+
+"Please select car brand." = "দয়া করে গাড়ির ব্র্যান্ড নির্বাচন করুন।";
+"Please select car model." = "দয়া করে গাড়ির মডেল নির্বাচন করুন।";
+"Please enter year." = "দয়া করে বছর লিখুন।";
+"Please enter number plate text." = "দয়া করে নাম্বার প্লেটের লেখা লিখুন।";
+"Please select a color." = "দয়া করে একটি রঙ নির্বাচন করুন।";
+"Select car brand first!" = "প্রথমে গাড়ির ব্র্যান্ড নির্বাচন করুন!";
+
+"Saved Address" = "সংরক্ষিত ঠিকানা";
+"Select Address" = "ঠিকানা নির্বাচন করুন";
+"Please select the address where you want to get your car washed." = "দয়া করে যে ঠিকানায় আপনার গাড়ি ধুতে চান তা নির্বাচন করুন।";
+"Delete" = "মুছে ফেলুন";
+"Are you sure you want to delete this address?" = "আপনি কি নিশ্চিত আপনি এই ঠিকানাটি মুছে ফেলতে চান?";
+
+"Update" = "আপডেট করুন";
+"Save" = "সংরক্ষণ করুন";
+"Please enter name of address." = "দয়া করে ঠিকানার নাম লিখুন।";
+"Please enter house No, Building Name." = "দয়া করে বাড়ি নম্বর, বিল্ডিংয়ের নাম লিখুন।";
+"Please select Address." = "দয়া করে ঠিকানা নির্বাচন করুন।";
+
+"Please select the time slot when you want to get your car washed." = "দয়া করে সময় নির্বাচন করুন যখন আপনি আপনার গাড়ি ধুতে চান।";
+
+"Payment cancel." = "পেমেন্ট বাতিল হয়েছে।";
+
+"Write here..." = "এখানে লিখুন...";
+"Choose Image" = "ছবি নির্বাচন করুন";
+"Camera" = "ক্যামেরা";
+"Gallery" = "গ্যালারি";
+"Please enter description." = "দয়া করে বিবরণ লিখুন।";
+"Warning" = "সতর্কতা";
+"You don't have camera" = "আপনার ক্যামেরা নেই";
+
+"Please select rating." = "দয়া করে রেটিং নির্বাচন করুন।";
+"Please enter review." = "দয়া করে রিভিউ লিখুন।";
+"You can select Maximum 4 Images." = "আপনি সর্বোচ্চ ৪টি ছবি নির্বাচন করতে পারবেন।";
+"Restricted" = "সীমাবদ্ধ";
+"You've been restricted from using the camera on this device. Without camera access you can't select images." = "এই ডিভাইসে ক্যামেরা ব্যবহারে আপনাকে সীমাবদ্ধ করা হয়েছে। ক্যামেরা অ্যাক্সেস ছাড়া আপনি ছবি নির্বাচন করতে পারবেন না।";
+"It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Close this app.\n\n2. Open the Settings app.\n\n3. Scroll to the bottom and select this app in the list.\n\n4. Allow Access.\n\n5. Open this app and try again." = "মনে হচ্ছে আপনার গোপনীয়তা সেটিংস আমাদের ক্যামেরায় প্রবেশ থেকে বাধা দিচ্ছে ছবি আপলোড করার জন্য। আপনি এটি ঠিক করতে পারেন নিম্নলিখিতভাবে:\n\n1. এই অ্যাপটি বন্ধ করুন।\n\n2. সেটিংস অ্যাপ খুলুন।\n\n3. নিচে স্ক্রল করুন এবং তালিকা থেকে এই অ্যাপটি নির্বাচন করুন।\n\n4. অ্যাক্সেস অনুমোদন করুন।\n\n5. এই অ্যাপটি খুলুন এবং আবার চেষ্টা করুন।";
+"It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Touch the Go button below to open the Settings app.\n\n2. Allow Access.\n\n3. Open this app and try again." = "মনে হচ্ছে আপনার গোপনীয়তা সেটিংস আমাদের ক্যামেরায় প্রবেশ থেকে বাধা দিচ্ছে ছবি আপলোড করার জন্য। আপনি এটি ঠিক করতে পারেন নিম্নলিখিতভাবে:\n\n1. নিচের 'যাও' বোতামে চাপুন সেটিংস অ্যাপ খুলতে।\n\n2. অ্যাক্সেস অনুমোদন করুন।\n\n3. এই অ্যাপটি খুলুন এবং আবার চেষ্টা করুন।";
+"Go" = "যাও";
+"Error" = "ত্রুটি";
+
+"• Order ID :" = "• অর্ডার আইডি :";
+"• Car Model :" = "• গাড়ির মডেল :";
+"• Car Number Plate :" = "• গাড়ির নাম্বার প্লেট :";
+"• Date & Time :" = "• তারিখ এবং সময় :";
+
+"Please enter message." = "দয়া করে বার্তা লিখুন।";
+
+"Please enter name." = "দয়া করে নাম লিখুন।";
+"Please enter email." = "দয়া করে ইমেইল লিখুন।";
+"Please enter valid email." = "দয়া করে বৈধ ইমেইল লিখুন।";
+
+"Service Accepted" = "সেবা গ্রহণ করা হয়েছে";
+"Service In-Progress" = "সেবা চলমান";
+"Completed" = "সম্পন্ন হয়েছে";
+
+"Currently, you don’t have any active washes.Schedule one now." = "বর্তমানে আপনার কোনো সক্রিয় ধোয়া নেই।\nএখনই একটি বুক করুন।";
+"No notifications yet." = "এখনও কোনো নোটিফিকেশন নেই।";
+"No records found." = "কোনো রেকর্ড পাওয়া যায়নি।";
+"You don’t have any pending orders." = "আপনার কোনো মুলতুবি অর্ডার নেই।";
+"You haven’t completed any orders yet." = "আপনি এখনও কোনো অর্ডার সম্পন্ন করেননি।";
+"There are no reviews for this service yet." = "এই সেবার জন্য এখনও কোনো রিভিউ নেই।";
+"You don’t have any saved cars yet." = "আপনার এখনও কোনো সেভ করা গাড়ি নেই।";
+"You don’t have any saved addresses yet." = "আপনার এখনও কোনো সেভ করা ঠিকানা নেই।";
+"Time slots are not available on this date. Please choose another date." = "এই তারিখে কোনো সময় স্লট উপলব্ধ নেই। অনুগ্রহ করে অন্য একটি তারিখ নির্বাচন করুন।";

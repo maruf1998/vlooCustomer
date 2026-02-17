@@ -1,0 +1,254 @@
+/* 
+  Localizable.strings
+  Tarjim
+
+  Created by Maroofff   on 12/03/24.
+  
+*/
+"Get Started" = "ابدأ";
+"Sign In" = "تسجيل الدخول";
+"Enter your phone number" = "أدخل رقم هاتفك";
+"Phone Number" = "رقم الهاتف";
+"Verification Code" = "رمز التحقق";
+"Enter the verification code send at" = "أدخل رمز التحقق المرسل إلى";
+"Resend Code" = "إعادة إرسال الرمز";
+"Verify" = "تحقق";
+
+"Contact Us" = "اتصل بنا";
+"Inbox" = "الوارد";
+"Email Us" = "راسلنا عبر البريد الإلكتروني";
+"Email" = "البريد الإلكتروني";
+"Submit" = "إرسال";
+"Name" = "اسم";
+
+"Help" = "مساعدة";
+
+"Privacy and Conditions" = "الخصوصية والشروط";
+"Terms of Services" = "شروط الخدمة";
+"Updated" = "محدث";
+"About Us" = "معلومات عنا";
+"About Vloo" = "حول Vloo";
+
+"Change Language" = "تغيير اللغة";
+"Save" = "حفظ";
+
+"Order History" = "سجل الطلبات";
+"Pending" = "قيد الانتظار";
+"Completed" = "مكتمل";
+"Rate Service" = "تقييم الخدمة";
+"Appointment Details" = "تفاصيل الموعد";
+"Servie Details" = "تفاصيل الخدمة";
+
+"Location Name" = "اسم الموقع";
+"Status" = "الحالة";
+"Featured Services" = "الخدمات المميزة";
+
+"Select a Vehicle" = "اختر مركبة";
+"Add a new car" = "أضف سيارة جديدة";
+"Car Brand" = "ماركة السيارة";
+"Brand" = "العلامة التجارية";
+"Car Model" = "طراز السيارة";
+"Model" = "الطراز";
+"Year" = "السنة";
+"Number Plate" = "رقم اللوحة";
+"Car Color" = "لون السيارة";
+"(Tap on wheel to select color)" = "(اضغط على العجلة لاختيار اللون)";
+"Select Service" = "اختر خدمة";
+"Extras" = "إضافات";
+"Next" = "التالي";
+
+"Notifications" = "الإشعارات";
+
+"Details" = "التفاصيل";
+"Reviews" = "المراجعات";
+"Working Hours" = "ساعات العمل";
+"Opens" = "يفتح";
+"Closes" = "يغلق";
+
+"Saved Cars" = "السيارات المحفوظة";
+"Add Another Car" = "أضف سيارة أخرى";
+
+"Select Address" = "اختر العنوان";
+
+"Add Another Address" = "أضف عنوانًا آخر";
+
+"Select Date and Time" = "اختر التاريخ والوقت";
+"Choose Time" = "اختر الوقت";
+
+"Payment" = "الدفع";
+
+"Car Details :" = "تفاصيل السيارة :";
+
+"Select Address" = "اختر العنوان";
+"Search Address..." = "ابحث عن العنوان...";
+"Select Address Type" = "اختر نوع العنوان";
+"House No., Building Name (Required)*" = "رقم المنزل، اسم المبنى (مطلوب)*";
+"Address" = "العنوان";
+
+"Details" = "التفاصيل";
+"● Service Details" = "● تفاصيل الخدمة";
+"● Appointment Details" = "● تفاصيل الموعد";
+"● Service Location" = "● موقع الخدمة";
+"Complete Service" = "إنهاء الخدمة";
+
+"Type here to send..." = "اكتب هنا للإرسال...";
+
+"Congratulations" = "تهانينا";
+"Your appointment has been successfully booked." = "تم حجز موعدك بنجاح.";
+"Check order status" = "تحقق من حالة الطلب";
+
+"Done" = "تم";
+
+"Service Completed" = "اكتملت الخدمة";
+"Your service has been marked as completed" = "تم وضع علامة على خدمتك كمكتملة";
+"Before" = "قبل";
+"After" = "بعد";
+"Complete & Review" = "إنهاء ومراجعة";
+"Close" = "إغلاق";
+
+"Give a Review" = "أعطِ مراجعة";
+"Select Photos" = "اختر الصور";
+"Submit" = "إرسال";
+"SKIP" = "تخطي";
+
+"Thank You" = "شكرًا لك";
+"Thank you for your valuable feedback." = "شكرًا لك على ملاحظاتك القيمة.";
+"Go to Home" = "الانتقال إلى الصفحة الرئيسية";
+
+"Personal Information" = "المعلومات الشخصية";
+"Enter Your Name" = "أدخل اسمك";
+"Enter Your Email" = "أدخل بريدك الإلكتروني";
+"Phone Number" = "رقم الهاتف";
+"Save Changes" = "حفظ التغييرات";
+
+"Please Enter a valid mobile number." = "يرجى إدخال رقم جوال صالح.";
+"Enter OTP" = "أدخل رمز التحقق";
+"OTP sent successfully." = "تم إرسال رمز التحقق بنجاح.";
+"Phone number verified successfully." = "تم التحقق من رقم الهاتف بنجاح.";
+"OTP verification failed." = "فشل التحقق من رمز التحقق.";
+
+"OK" = "موافق";
+
+"Describe the problem you are having..." = "صف المشكلة التي تواجهها...";
+"Please enter email." = "يرجى إدخال البريد الإلكتروني.";
+"Please enter valid email." = "يرجى إدخال بريد إلكتروني صالح.";
+"Please enter name." = "يرجى إدخال الاسم.";
+"Please enter description." = "يرجى إدخال الوصف.";
+
+"Request ID :" = "معرّف الطلب :";
+
+"Wallet" = "المحفظة";
+"Add a Car" = "أضف سيارة";
+"My Orders" = "طلباتي";
+"About Us" = "معلومات عنا";
+"Contact Us" = "اتصل بنا";
+"Help" = "مساعدة";
+"Privacy and Conditions" = "الخصوصية والشروط";
+"Sign Out" = "تسجيل الخروج";
+
+"Order ID :" = "معرّف الطلب :";
+"Car Model :" = "طراز السيارة :";
+"Address :" = "العنوان :";
+"Date & Time :" = "التاريخ والوقت :";
+"More Details" = "المزيد من التفاصيل";
+
+"Select car brand first!" = "يرجى اختيار ماركة السيارة أولاً!";
+"Please select car brand." = "يرجى اختيار ماركة السيارة.";
+"Please select car model." = "يرجى اختيار طراز السيارة.";
+"Please select year." = "يرجى اختيار السنة.";
+"Please enter number plate." = "يرجى إدخال رقم اللوحة.";
+"Please enter number plate." = "يرجى إدخال رقم اللوحة.";
+"Please select a color." = "يرجى اختيار اللون.";
+"Please select a service." = "يرجى اختيار الخدمة.";
+"Please select a service." = "يرجى اختيار الخدمة.";
+
+"Today" = "اليوم";
+"Yesterday" = "أمس";
+
+"Add a Car" = "أضف سيارة";
+"Add Address" = "أضف عنوانًا";
+"My Orders" = "طلباتي";
+"Change Language" = "تغيير اللغة";
+"About Us" = "معلومات عنا";
+"Contact Us" = "اتصل بنا";
+"Help" = "مساعدة";
+"Privacy and Conditions" = "الخصوصية والشروط";
+"Sign Out" = "تسجيل الخروج";
+"Are you sure you want to sign out?" = "هل أنت متأكد أنك تريد تسجيل الخروج؟";
+"Cancel" = "إلغاء";
+
+"Select Ca" = "اختر سيارة";
+"Saved Cars" = "السيارات المحفوظة";
+"Please select the car that you want to get washed." = "يرجى اختيار السيارة التي تريد غسلها.";
+"Delete" = "حذف";
+"Are you sure you want to delete this car?" = "هل أنت متأكد أنك تريد حذف هذه السيارة؟";
+
+"Please select car brand." = "يرجى اختيار ماركة السيارة.";
+"Please select car model." = "يرجى اختيار طراز السيارة.";
+"Please enter year." = "يرجى إدخال السنة.";
+"Please enter number plate text." = "يرجى إدخال نص رقم اللوحة.";
+"Please select a color." = "يرجى اختيار اللون.";
+"Select car brand first!" = "يرجى اختيار ماركة السيارة أولاً!";
+
+"Saved Address" = "العناوين المحفوظة";
+"Select Address" = "اختر عنوانًا";
+"Please select the address where you want to get your car washed." = "يرجى اختيار العنوان الذي تريد غسل سيارتك فيه.";
+"Delete" = "حذف";
+"Are you sure you want to delete this address?" = "هل أنت متأكد أنك تريد حذف هذا العنوان؟";
+
+"Update" = "تحديث";
+"Save" = "حفظ";
+"Please enter name of address." = "يرجى إدخال اسم العنوان.";
+"Please enter house No, Building Name." = "يرجى إدخال رقم المنزل واسم المبنى.";
+"Please select Address." = "يرجى اختيار العنوان.";
+
+"Please select the time slot when you want to get your car washed." = "يرجى اختيار الفترة الزمنية التي تريد غسل سيارتك فيها.";
+
+"Payment cancel." = "تم إلغاء الدفع.";
+
+"Write here..." = "اكتب هنا...";
+"Choose Image" = "اختر صورة";
+"Camera" = "الكاميرا";
+"Gallery" = "المعرض";
+"Please enter description." = "يرجى إدخال الوصف.";
+"Warning" = "تحذير";
+"You don't have camera" = "ليس لديك كاميرا";
+
+"Please select rating." = "يرجى اختيار التقييم.";
+"Please enter review." = "يرجى إدخال المراجعة.";
+"You can select Maximum 4 Images." = "يمكنك اختيار 4 صور كحد أقصى.";
+"Restricted" = "مقيّد";
+"You've been restricted from using the camera on this device. Without camera access you can't select images." = "تم تقييدك من استخدام الكاميرا على هذا الجهاز. بدون إذن الكاميرا لا يمكنك اختيار الصور.";
+"It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Close this app.\n\n2. Open the Settings app.\n\n3. Scroll to the bottom and select this app in the list.\n\n4. Allow Access.\n\n5. Open this app and try again." = "يبدو أن إعدادات الخصوصية لديك تمنعنا من الوصول إلى الكاميرا لتحميل الصور. يمكنك إصلاح ذلك من خلال القيام بما يلي:\n\n1. أغلق هذا التطبيق.\n\n2. افتح تطبيق الإعدادات.\n\n3. مرر للأسفل وحدد هذا التطبيق من القائمة.\n\n4. اسمح بالوصول.\n\n5. افتح هذا التطبيق وحاول مرة أخرى.";
+"It looks like your privacy settings are preventing us from accessing your camera to Upload Images. You can fix this by doing the following:\n\n1. Touch the Go button below to open the Settings app.\n\n2. Allow Access.\n\n3. Open this app and try again." = "يبدو أن إعدادات الخصوصية لديك تمنعنا من الوصول إلى الكاميرا لتحميل الصور. يمكنك إصلاح ذلك من خلال القيام بما يلي:\n\n1. اضغط على زر الانتقال أدناه لفتح تطبيق الإعدادات.\n\n2. اسمح بالوصول.\n\n3. افتح هذا التطبيق وحاول مرة أخرى.";
+"Go" = "انتقال";
+"Error" = "خطأ";
+
+"• Order ID :" = "• معرّف الطلب :";
+"• Car Model :" = "• طراز السيارة :";
+"• Car Number Plate :" = "• رقم لوحة السيارة :";
+"• Date & Time :" = "• التاريخ والوقت :";
+
+"Please enter message." = "يرجى إدخال الرسالة.";
+
+"Please enter name." = "يرجى إدخال الاسم.";
+"Please enter email." = "يرجى إدخال البريد الإلكتروني.";
+"Please enter valid email." = "يرجى إدخال بريد إلكتروني صالح.";
+
+"Service Accepted" = "Service Accepted";
+"Service In-Progress" = "Service In-Progress";
+"Completed" = "Completed";
+
+"Service Accepted" = "تم قبول الخدمة";
+"Service In-Progress" = "الخدمة قيد التنفيذ";
+"Completed" = "مكتملة";
+
+"Currently, you don’t have any active washes.Schedule one now." = "حاليًا، ليس لديك أي غسلات نشطة.\nقم بجدولة واحدة الآن.";
+"No notifications yet." = "لا توجد إشعارات بعد.";
+"No records found." = "لم يتم العثور على سجلات.";
+"You don’t have any pending orders." = "ليس لديك أي طلبات معلّقة.";
+"You haven’t completed any orders yet." = "لم تكمل أي طلبات بعد.";
+"There are no reviews for this service yet." = "لا توجد أي مراجعات لهذه الخدمة بعد.";
+"You don’t have any saved cars yet." = "ليس لديك أي سيارات محفوظة بعد.";
+"You don’t have any saved addresses yet." = "ليس لديك أي عناوين محفوظة بعد.";
+"Time slots are not available on this date. Please choose another date." = "الفترات الزمنية غير متاحة في هذا التاريخ. يرجى اختيار تاريخ آخر.";
