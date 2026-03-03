@@ -48,4 +48,6 @@ Thumbs.db
 *.mov
 *.wmv
 
-/Pods
+Build/
+DerivedData/
+Pods/
